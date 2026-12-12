@@ -1,0 +1,1 @@
+Open SETI Atlas publishes reproducible searches for radio signals in public telescope archives. [Discovery register](https://github.com/Mcgee1704/open-seti-atlas/tree/main/science/discovery).
