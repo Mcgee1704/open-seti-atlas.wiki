@@ -1,0 +1,12 @@
+# Kurze Driftspuren am 13. Dezember 2026
+
+Im C- und X-Empfänger von Green Bank findet eine neue Auswertung kurze, künstlich eingesetzte Linien häufiger wieder. Bei gleicher gemessener Fehlalarmzahl erkennt sie im C-Band 26 von 64 zwölf Sekunden langen Testsignalen gegenüber 7 mit dem bisherigen Verfahren. Im X-Band waren es 31 gegenüber 3. Die stärkste tatsächliche C-Auffälligkeit des Vergleichs bei 7466,285543 MHz blieb in den anderen Zielbeobachtungen unter der Schwelle. Ihre Herkunft ist offen. [Bericht und Diagramme](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/DE.md) · [Testdaten und Unsicherheit](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/operating-points.csv)
+
+| Grundlage | Daten für Menschen und KI |
+|---|---|
+| Verfahren, Parameter und Reproduktion | [Methoden](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/METHODS.md) |
+| Signale und Gegenmessungen | [Alle Messwerte](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/events.csv) · [Wiederholungsprüfung](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/recurrence.csv) |
+| Drei Ziel- und drei Referenzbeobachtungen | [Abbildung](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/waterfall.png) · [Bilddaten](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/waterfall.json.gz) |
+| Nachweise und Vergleich mit veröffentlichter Forschung | [Technischer Prüfbericht](https://github.com/Mcgee1704/open-seti-atlas/blob/d445714a81bd3b7281afaeffbcc2ae7479f11109/science/discovery/followups/2026-12-13/verification.json) · [Green-Bank-Originalarbeit](https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf) |
+
+Beobachtungsdatum und Auswertung sind getrennt zu lesen. Die Green-Bank-Daten stammen vom 18. Dezember 2025, die neue Auswertung vom 13. Dezember 2026. Mit anderen Methoden kann man die archivierten Fenster erneut prüfen. [Teleskoparchiv](https://seti.berkeley.edu/atlas/)
