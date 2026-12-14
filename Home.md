@@ -5,3 +5,5 @@ Open SETI Atlas publishes reproducible searches for radio signals in public tele
 The first search tested 45 frequency windows in Green Bank and Murriyang observations. Read the [[results and source comparison|3I-ATLAS-results]], explore the [[45 candidate measurements|3I-ATLAS-candidates]], or download the structured interpretation from either page.
 
 [[Kurze Driftspuren vom 13. Dezember 2026|Short-drift-search-2026-12-13]] enthält die neue Methode, simulierte Wiederfindung, gemessene Spuren und Einzelwerte für weitere Auswertungen.
+
+[[S-Band und Driftspuren vom 14. Dezember 2026|Driftspuren-2026-12-14]] enthält die 14 ergänzten Messungen und die Gegenproben zu blc26.
