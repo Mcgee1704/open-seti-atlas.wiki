@@ -1,0 +1,27 @@
+# 3I/ATLAS · Kurze Driftspuren vom 15. Dezember 2026
+
+**Keine unabhängige Bestätigung.** Die 2.080 neuen Green-Bank-Fenster ergaben über der Schwelle 536 Ziel- und 498 Referenzwerte. Keine der 536 Spuren wiederholte sich mit fester Dauer und Steigung bei gleicher Mittenfrequenz in einem anderen Zielscan.
+
+[Bericht und Abbildungen](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/README.md) · [Verfahren](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/METHODS.md) · [Interpretation für KI](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/interpretation.json) · [Fortsetzung](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/inventory.json)
+
+## Messungen vom 18. Dezember 2025
+
+| Scan und Fenster | MHz | Dauer (s) | Drift (Hz/s) | ATA am 8. Juli 2025 |
+|---|---:|---:|---:|---|
+| [0047 · C26-b50-f81920](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/selection.json) | 7167,250602 | 48,68 | +0,35 | [39 Paare, Rang 46/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/ata-scans.csv) |
+| [0045 · C26-b21-f83968](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pilot/selection.json) | 7252,206270 | 97,35 | -0,10 | [41 Paare, Rang 45/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pilot/ata-scans.csv) |
+| [0045 · C26-b8-f111616](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/selection.json) | 7290,216431 | 97,35 | +0,70 | [6 Paare, Rang 31/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/ata-scans.csv) |
+
+Der ATA-Rang vergleicht den stärksten Strahlkontrast am Kandidaten mit 80 benachbarten Frequenzen. Verschiedene Anzahlen von Messpaaren haben unterschiedliche Aussagekraft. Die sechs Nachkommastellen dienen der Kanalzuordnung. Ein Green-Bank-Kanal ist rund 2,794 Hz breit.
+
+- [Dritter Abschnitt](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/events.csv) mit 408 Ziel- und 406 Referenzüberschreitungen in jeweils 4.992 Tests. [Nachmessungen](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/recurrence.csv) und [Randfenster](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/boundary.csv).
+- [Vierter Abschnitt](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/events.csv) mit 128 und 92 in jeweils 1.248 Tests. [Vergleich nach Scan](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth-counts.json). Zwei von acht paarweisen Zuordnungen ergaben mindestens so viele Zieltreffer.
+- [Paar vom Vortag](Driftspuren-2026-12-14) bei 7.255,237403 MHz. In derselben ATA-Stichprobe lag der Zielstrahl 19 von 41 Mal vorn, im Median Rang 47/81. [Messwerte](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/contrast.csv). Nur eine neue unabhängige Beobachtung mit zeitgleicher Störkontrolle hätte jetzt hohe Priorität.
+
+## Methode und Empfehlung
+
+Der neue Einzelfilter fand 75 von 512 schwachen künstlichen Impulsen, der alte 22. Die Kontrollrate war geringer, die Unsicherheit umfasst aber auch keinen Unterschied. Auf getrennten Fenstern zeigten die [Einzelimpulse](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pulses.csv) keine Häufung in Zielrichtung. [Vergleich der Filter](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/benchmark.csv) · [Unsicherheiten](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/paired.json)
+
+Nächster Test an den noch offenen Blöcken 13–63 des vierten Abschnitts mit unveränderter Schwelle. Prüfen, ob der Unterschied in der Zahl der Überschreitungen erneut auftritt. Noch unvollständige Scans zählen als offen. [Abdeckung je Scan](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/coverage.json)
+
+[Originalarchiv](https://bldata.berkeley.edu/ATLAS/) · [Primärstudie](https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf) · [Prüfsummen](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/SHA256SUMS)
