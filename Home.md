@@ -4,10 +4,11 @@ Open SETI Atlas publishes reproducible searches for radio signals in public tele
 
 The first search tested 45 frequency windows in Green Bank and Murriyang observations. Read the [[results and source comparison|3I-ATLAS-results]], explore the [[45 candidate measurements|3I-ATLAS-candidates]], or download the structured interpretation from either page.
 
-[[Kurze Driftspuren vom 13. Dezember 2026|Short-drift-search-2026-12-13]] enthält die neue Methode, simulierte Wiederfindung, gemessene Spuren und Einzelwerte für weitere Auswertungen.
+## Short drift searches
 
-[[S-Band und Driftspuren vom 14. Dezember 2026|Driftspuren-2026-12-14]] enthält die 14 ergänzten Messungen und die Gegenproben zu blc26.
+The dates below refer to the analyses. Green Bank recorded the observations on 18 December 2025.
 
-[[Driftspuren vom 15. Dezember 2026|Driftspuren-2026-12-15]] dokumentiert 2.080 neue Fenster, Gegenproben und den Test des Einzelfilters.
-
-[[Driftspuren vom 16. Dezember 2026|Driftspuren-2026-12-16]] zeigt die neuen blc26-Messwerte, die Gegenproben am Allen Telescope Array und die nächsten Kandidaten.
+- [[16 December 2026 · Fourth section complete|Short-drift-search-2026-12-16]] covers the latest Green Bank measurements, cross-checks at the Allen Telescope Array and priorities for follow-up.
+- [[15 December 2026 · Single-integration filter|Short-drift-search-2026-12-15]] reports the results for 2,080 new windows, recurrence checks and a test of the new filter.
+- [[14 December 2026 · S band and short drift tracks|Short-drift-search-2026-12-14]] covers the 14 outstanding S-band measurements and cross-checks for the blc26 data stream.
+- [[13 December 2026 · Short drift tracks|Short-drift-search-2026-12-13]] introduces the method and provides recovery tests with simulated signals, observed tracks and individual measurements for reanalysis.

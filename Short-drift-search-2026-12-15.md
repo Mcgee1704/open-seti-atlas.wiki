@@ -1,0 +1,29 @@
+# 3I/ATLAS · Short drift tracks · 15 December 2026
+
+**No independent confirmation.** Across 2,080 new Green Bank windows, 536 target scores and 498 reference scores exceeded the threshold. None of the 536 target tracks recurred above threshold in another target scan with the centre frequency, duration and drift rate held fixed.
+
+[Report and figures in German](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/README.md) · [Methods in German](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/METHODS.md) · [Machine-readable interpretation](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/interpretation.json) · [Search inventory](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/inventory.json)
+
+## Green Bank observations from 18 December 2025
+
+| Scan and window | Frequency (MHz) | Duration (s) | Drift rate (Hz/s) | ATA on 8 July 2025 |
+|---|---:|---:|---:|---|
+| [0047 · C26-b50-f81920](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/selection.json) | 7,167.250602 | 48.68 | +0.35 | [39 pairs, rank 46/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/ata-scans.csv) |
+| [0045 · C26-b21-f83968](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pilot/selection.json) | 7,252.206270 | 97.35 | −0.10 | [41 pairs, rank 45/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pilot/ata-scans.csv) |
+| [0045 · C26-b8-f111616](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/selection.json) | 7,290.216431 | 97.35 | +0.70 | [6 pairs, rank 31/81](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/ata-scans.csv) |
+
+The Allen Telescope Array (ATA) rank compares the strongest contrast between beams at the candidate frequency with the contrast at 80 nearby frequencies. The strength of the evidence depends on the number of measurement pairs. The six decimal places identify the channel. Each Green Bank channel is about 2.794 Hz wide.
+
+- **[Third section](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/events.csv).** Of 4,992 tests per group, 408 target scores and 406 reference scores exceeded threshold. [Follow-up measurements](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/recurrence.csv) · [Boundary windows](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/boundary.csv)
+- **[Fourth section](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/events.csv).** Of 1,248 tests per group, 128 target scores and 92 reference scores exceeded threshold. Two of eight pairwise assignments produced at least as many target hits. [Comparison by scan](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth-counts.json)
+- **[Previous day's pair](https://github.com/Mcgee1704/open-seti-atlas/wiki/Short-drift-search-2026-12-14) at 7,255.237403 MHz.** In the same ATA sample, the target beam was stronger in 19 of 41 pairs. The median contrast ranked 47th out of 81. A new, independent observation with a simultaneous interference check is the only high-priority follow-up for this pair. [Measurements](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/contrast.csv)
+
+## Filter test and next steps
+
+The new single-integration filter recovered **75 of 512** weak injected pulses. The previous filter recovered 22. The observed control rate was lower, although the uncertainty interval for the difference included zero. In a separate set of windows, [individual pulses](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/pulses.csv) showed no concentration in the target direction.
+
+[Filter comparison](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/benchmark.csv) · [Uncertainty estimates](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/paired.json)
+
+The next test will use the unchanged threshold on the remaining blocks 13–63 of the fourth section. It will check whether the difference in above-threshold counts recurs. Incomplete scans remain pending. [Coverage by scan](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/fourth/coverage.json)
+
+[Original archive](https://bldata.berkeley.edu/ATLAS/) · [Primary study](https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf) · [Checksums](https://github.com/Mcgee1704/open-seti-atlas/blob/d0db8b0da9a01bf54f914eed29b56627cdcbf853/science/discovery/followups/2026-12-15/SHA256SUMS)
