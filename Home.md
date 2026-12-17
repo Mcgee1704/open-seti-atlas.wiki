@@ -12,3 +12,5 @@ The dates below refer to the analyses. Green Bank recorded the observations on 1
 - [[15 December 2026 · Single-integration filter|Short-drift-search-2026-12-15]] reports the results for 2,080 new windows, recurrence checks and a test of the new filter.
 - [[14 December 2026 · S band and short drift tracks|Short-drift-search-2026-12-14]] covers the 14 outstanding S-band measurements and cross-checks for the blc26 data stream.
 - [[13 December 2026 · Short drift tracks|Short-drift-search-2026-12-13]] introduces the method and provides recovery tests with simulated signals, observed tracks and individual measurements for reanalysis.
+
+[[Short drift search · 17 December 2026|Short-drift-search-2026-12-17]] reports the fifth frequency strip and the 35 held-out beam pairs.
