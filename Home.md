@@ -14,3 +14,5 @@ The dates below refer to the analyses. Green Bank recorded the observations on 1
 - [[13 December 2026 · Short drift tracks|Short-drift-search-2026-12-13]] introduces the method and provides recovery tests with simulated signals, observed tracks and individual measurements for reanalysis.
 
 [[Short drift search · 17 December 2026|Short-drift-search-2026-12-17]] reports the fifth frequency strip and the 35 held-out beam pairs.
+
+[[Short drift search · 18 December 2026|Short-drift-search-2026-12-18]] completes strip five and checks two long tracks at a second telescope.
