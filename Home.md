@@ -22,3 +22,5 @@ The dates below refer to the analyses. Green Bank recorded the observations on 1
 [[Short drift search · 20 December 2026|Short-drift-search-2026-12-20]] reports the seventh frequency strip and the 35 reserved ATA visits.
 
 [[Short drift search · 21 December 2026|Short-drift-search-2026-12-21]] reports the eighth frequency strip and the 35 reserved ATA visits.
+
+[[Short drift search · 22 December 2026|Short-drift-search-2026-12-22]] completes the eighth frequency strip and checks a regularly spaced interference pattern.
