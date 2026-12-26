@@ -26,3 +26,5 @@ The dates below refer to the analyses. Green Bank recorded the observations on 1
 [[Short drift search · 22 December 2026|Short-drift-search-2026-12-22]] completes the eighth frequency strip and checks a regularly spaced interference pattern.
 
 [[Short drift search · 23 December 2026|Short-drift-search-2026-12-23]] reports strip nine coverage and tests a line pattern at three other tunings.
+
+[[Short drift search · 26 December 2026|Short-drift-search-2026-12-26]] completes strip nine and checks two short tracks at the Allen Telescope Array.

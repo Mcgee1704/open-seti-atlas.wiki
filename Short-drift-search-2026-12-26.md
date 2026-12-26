@@ -1,0 +1,20 @@
+# Strip 9 complete · 26 December 2026
+
+**No confirmed signal.** All 64 planned Green Bank blocks are complete. Across 2,048 frequency windows per pointing, 507 of 6,144 target measurements crossed threshold compared with 509 of 6,144 reference measurements. The final 13 blocks alone favored the target by 28 crossings. The earlier 51 favored the references by 30.
+
+[Full report](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/README.md) · [Measurements](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/events.csv) · [All block counts](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/strip-counts.csv) · [Uncertainty](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/strip.json) · [Coverage chart](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/strip.png)
+
+## Two short tracks
+
+* **7154.952928 MHz** lasted 18.25 s at +0.40 Hz/s. It did not repeat in the other target scans. A second maximum in the same window had a different frequency and an opposite slope. [Selected fit](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/selection.json) · [Six scans](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/waterfall.png) · [Drift test](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/stability.png)
+* **7160.853442 MHz** ranked 60th of 81 in the reserved Allen Telescope Array count comparison. Two target visits and three reversed visits placed the anchor in the top four. Lower its priority. [Position scores](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/previous/positions.csv)
+
+At **7154.952928 MHz** the pilot target advantage depended on one visit. In the [35 reserved visits](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/second/positions.csv) the difference ranked 28th of 81, with two target and one reversed top-four placements. The target won 15 of 35 direct comparisons. Retain the track at low priority. Neither event has independent confirmation.
+
+[Independent comparisons](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/beam-test.json) · [Beam chart](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/beams.png) · [Recorder checks](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/recorder.json) · [Methods](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/METHODS.md) · [Machine-readable results](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/interpretation.json) · [Checksums](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/SHA256SUMS)
+
+## Next measurements
+
+Begin [strip 10](https://github.com/Mcgee1704/open-seti-atlas/blob/9e9d58953e85e4db9d42d59496f40f880eb7619c/science/discovery/followups/2026-12-26/inventory.json) at offset 296960. Seek another epoch for 7181.664372 MHz with a fixed tolerance and simultaneous reference data. The separate blc23 channel 4 job ran out of GPU memory before validation. Its coverage is still open.
+
+[[Earlier measurements|Short-drift-search-2026-12-23]]
