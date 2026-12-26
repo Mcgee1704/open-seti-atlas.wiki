@@ -1,5 +1,9 @@
 Open SETI Atlas publishes reproducible searches for radio signals in public telescope archives. [Discovery register](https://github.com/Mcgee1704/open-seti-atlas/tree/main/science/discovery).
 
+## Voltage experiments
+
+[[Green Bank delay test|Green-Bank-delay-test]] compares repeated modulation in paired pointings and documents the independent numerical checks.
+
 ## 3I/ATLAS candidate follow-up
 
 The first search tested 45 frequency windows in Green Bank and Murriyang observations. Read the [[results and source comparison|3I-ATLAS-results]], explore the [[45 candidate measurements|3I-ATLAS-candidates]], or download the structured interpretation from either page.
